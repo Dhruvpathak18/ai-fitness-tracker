@@ -1,0 +1,18 @@
+# Node/Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+.env
+
+# Java/Microservices Backend (Catches build folders in ALL sub-directories)
+**/target/
+**/build/
+*.jar
+*.war
+
+# IDEs & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
